@@ -12,3 +12,6 @@
 
 /* Report figures remain readable at their natural aspect ratio; open the image for full-resolution details. */
 .output{max-width:940px;margin:0 auto 30px}.figure-link{display:block;border:1px solid var(--rule);border-radius:var(--radius);background:white;overflow:hidden;text-decoration:none}.figure-link img{width:auto;max-width:100%;max-height:none;margin-inline:auto;border:0;border-radius:0}.figure-link:hover{border-color:var(--accent)}.poster-output{max-width:440px}.output figcaption{font-size:.88rem;line-height:1.5;margin:10px 0 0}.output-set{padding-bottom:24px}.output-set h2{margin-bottom:25px}@media(max-width:760px){.output{margin-bottom:25px}.output figcaption{font-size:.82rem}}
+
+/* Scale existing 16:9 video to the viewport without fixed-height letterboxing. */
+.output video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
